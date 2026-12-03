@@ -35,10 +35,9 @@ Desarrollador **full-stack** que construye aplicaciones web de punta a punta, de
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
-| 🛒 **[La Lista](https://github.com/alvaroem17/lista-compra)** · [demo](https://lista-compra-blond-nine.vercel.app) | PWA de lista de la compra compartida **en tiempo real**, con invitación por código. La usan a diario mi familia y amigos. | Vue 3, Pinia, Firebase, PWA |
+| 🛒 **La Lista** | PWA de lista de la compra compartida **en tiempo real**, con invitación por código. La usan a diario mi familia y amigos. | Vue 3, Pinia, Firebase, PWA |
 | 🎧 **[Audix](https://github.com/alvaroem17/audix)** | App de escritorio para **Windows y macOS** que convierte vídeos a audio y descarga vídeos y playlists de YouTube. Con instaladores publicados en Releases. | Rust, JavaScript, Python |
 | 🎮 **[Backlog Zero](https://alvaroem17.github.io/)** | Proyecto **en equipo**: diario de videojuegos para un grupo de amigos, con datos de IGDB y login con Google. Yo hice los perfiles, amigos, el bloque Completista y la wishlist. | Laravel, React, TypeScript, PostgreSQL, Docker |
-| 🎾 **[Padel API](https://github.com/alvaroem17/padel-api)** + [front](https://github.com/alvaroem17/padel-front) | API REST de reservas de pistas de pádel, con autenticación por Sanctum, disponibilidad y gestión de reservas. | Laravel, MySQL, Vue 3, TypeScript |
 
 👉 Más detalles y capturas en mi **[portfolio](https://alvaroem17.github.io/)**.
 
