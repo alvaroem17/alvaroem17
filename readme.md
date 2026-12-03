@@ -17,9 +17,8 @@
 
 Desarrollador **full-stack** que construye aplicaciones web de punta a punta, desde la base de datos hasta la interfaz. Vengo de **Administración de Sistemas en Red**, así que también sé desplegar y mantener lo que construyo (Linux, Docker, redes).
 
-- 💼 **+1 año como desarrollador full-stack** en Reboot Academy (Node.js, Vue 3, React, MongoDB, GraphQL).
-- 🎓 **Instructor y mentor** en su bootcamp full-stack, con **cientos de estudiantes** formados.
-- 🤖 He desarrollado una plataforma de formación corporativa con **creación de cursos asistida por IA**.
+- 💼 **+3 años desarrollando full-stack**, en empresa y en proyectos propios (Node.js, Vue 3, React, Laravel, MongoDB, GraphQL).
+- 🎓 **Instructor y mentor** en un bootcamp full-stack, con **cientos de estudiantes** formados.
 - 🎯 **Busco nuevos retos** como desarrollador full-stack o frontend. ¡Hablemos!
 
 ## 🛠️ Stack
@@ -31,13 +30,23 @@ Desarrollador **full-stack** que construye aplicaciones web de punta a punta, de
 | **Datos** | <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase" alt="Datos" /> |
 | **Sistemas y herramientas** | <img src="https://skillicons.dev/icons?i=linux,docker,git,github" alt="Sistemas" /> |
 
+## 🤖 Desarrollo con IA
+
+Uso la IA como parte de mi flujo de trabajo diario, no solo como autocompletado: la integro en mis herramientas y la dirijo, reviso y verifico lo que produce.
+
+- 🧠 **Claude Code** como entorno principal: le delego tareas de varios pasos (implementar, depurar, revisar código, preparar commits) y valido el resultado.
+- 🧩 **Personalizo mi entorno de agentes**: instrucciones de proyecto (`CLAUDE.md`), *skills* y plugins propios, subagentes especializados y servidores **MCP** para conectarlo con navegador, documentación y otras herramientas.
+- 🪝 **Automatización con hooks**: por ejemplo, me llegan notificaciones por **Telegram** cuando un agente termina o necesita que le responda.
+- ✍️ **Prompt engineering**: diseño de prompts y de material formativo generado con IA para un bootcamp.
+- 🏗️ **IA dentro del producto**: plataforma de formación corporativa con creación de cursos asistida por IA.
+
 ## 🚀 Proyectos destacados
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
 | 🛒 **La Lista** | PWA de lista de la compra compartida **en tiempo real**, con invitación por código. La usan a diario mi familia y amigos. | Vue 3, Pinia, Firebase, PWA |
 | 🎧 **[Audix](https://github.com/alvaroem17/audix)** | App de escritorio para **Windows y macOS** que convierte vídeos a audio y descarga vídeos y playlists de YouTube. Con instaladores publicados en Releases. | Rust, JavaScript, Python |
-| 🎮 **[Backlog Zero](https://alvaroem17.github.io/)** | Proyecto **en equipo**: diario de videojuegos para un grupo de amigos, con datos de IGDB y login con Google. Yo hice los perfiles, amigos, el bloque Completista y la wishlist. | Laravel, React, TypeScript, PostgreSQL, Docker |
+| 🎮 **Backlog Zero** | Proyecto **en equipo**: diario de videojuegos para un grupo de amigos, con datos de IGDB y login con Google. Yo hice los perfiles, amigos, el bloque Completista y la wishlist. | Laravel, React, TypeScript, PostgreSQL, Docker |
 
 👉 Más detalles y capturas en mi **[portfolio](https://alvaroem17.github.io/)**.
 
